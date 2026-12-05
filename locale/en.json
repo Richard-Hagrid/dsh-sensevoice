@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SenseVoice transcription",
+    "description": "Transcribe audio or video with the local SenseVoiceSmall model over MCP. Local inference stays offline; the cloud backend uploads the extracted audio track to SiliconFlow.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SenseVoice 转写",
+    "description": "通过 MCP 调用本机 SenseVoiceSmall，把音频或视频转成文字。默认本地离线推理；云端后端会把抽出的音轨上传到 SiliconFlow。",
+    "detail": "docs/DETAIL.md"
+  }
+}

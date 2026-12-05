@@ -1,0 +1,29 @@
+{
+  "name": "dsh-sensevoice",
+  "version": "0.1.0",
+  "description": "Expose SenseVoiceSmall local/cloud transcription to DeepSeek Harness through MCP.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Richard-Hagrid/dsh-sensevoice.git"
+  },
+  "homepage": "https://github.com/Richard-Hagrid/dsh-sensevoice#readme",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg",
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ]
+}
